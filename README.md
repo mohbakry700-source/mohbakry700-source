@@ -5,8 +5,9 @@
 **تعريب الألعاب الاستراتيجية • مودات الأندرويد • أدوات اللعب الأونلاين**  
 **Arabic Strategy Game Localization • Android Mods • Online Multiplayer Tools**
 
+[![Official Website](https://img.shields.io/badge/Official_Website-mohbakry700--source.github.io-D4AF37?style=for-the-badge&logo=githubpages&logoColor=060912)](https://mohbakry700-source.github.io)
 [![Telegram](https://img.shields.io/badge/Telegram-Albakry__Games99-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Albakry_Games99)
-[![Website](https://img.shields.io/badge/Official_Website-Albakry_Games-0F172A?style=for-the-badge&logo=cloudflare&logoColor=F38020)](https://albakry-games.albakrygames.workers.dev/)
+[![Mirror Site](https://img.shields.io/badge/Mirror_Website-Albakry_Games-0F172A?style=for-the-badge&logo=cloudflare&logoColor=F38020)](https://albakry-games.albakrygames.workers.dev/)
 
 [العربية](#-نبذة-عن-المشروع) • [English](#-about-the-project)
 
@@ -52,8 +53,9 @@
 
 ## 📬 تواصل معنا
 
+- 🌐 **الموقع الرسمي (GitHub Pages):** [mohbakry700-source.github.io](https://mohbakry700-source.github.io)
 - 📢 **قناة التليجرام الرسمية:** [t.me/Albakry_Games99](https://t.me/Albakry_Games99)
-- 🌍 **الموقع الرسمي:** [albakry-games.albakrygames.workers.dev](https://albakry-games.albakrygames.workers.dev/)
+- 🌍 **الموقع البديل:** [albakry-games.albakrygames.workers.dev](https://albakry-games.albakrygames.workers.dev/)
 
 </div>
 
@@ -95,5 +97,6 @@ We focus on crafting high-quality **Arabic localizations for classic strategy ga
 
 ## 📬 Connect With Us
 
+- 🌐 **Official Website (GitHub Pages):** [mohbakry700-source.github.io](https://mohbakry700-source.github.io)
 - 📢 **Official Telegram Channel:** [t.me/Albakry_Games99](https://t.me/Albakry_Games99)
-- 🌍 **Official Website:** [albakry-games.albakrygames.workers.dev](https://albakry-games.albakrygames.workers.dev/)
+- 🌍 **Mirror Website:** [albakry-games.albakrygames.workers.dev](https://albakry-games.albakrygames.workers.dev/)
